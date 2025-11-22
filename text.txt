@@ -1,0 +1,90 @@
+Git 
+Version control system is a tools that helps to track changes in code.
+Git is a version control system it is:
+Popular
+Free and open sourse
+fast and scalable
+
+Github 
+It is a Webside that allows devloper to store and manage their code using Git.
+https://github.com
+
+Github Account
+Create a new repository
+Make our first commit
+
+Set up Git
+VS code 
+win(git bush)
+mac(Terminal)
+
+check => git --version
+
+'Configuring Git'
+git config --global user.name "Muhammad Hamza Khan"
+git config --global user.email "codecatalystcrew@gmail.com"
+
+-------------------------------------
+ directory file=> ls 
+ all directory file=> ls -a
+working directory => pwd
+cd => change directory
+cd .. => out form current directory
+mkdir name => to make new directory
+-----------------------------------------
+'Clone and Status'
+
+Clone - cloning a rapository on a local meachine.
+i.e. git clone <-some link->
+
+
+Status - display a state of the code.
+i.e.git status
+
+Their are four type of status
+Untracked
+new file that git doesn't yet track.
+
+Modified
+changed.
+
+Staged
+file is ready to be committed.
+
+Unmodified
+unchanged.
+
+-------------------------------------------------
+
+Add and Commit
+
+add - adds new or changed file in your working directory to the git staging area.
+git add <file name>
+for all file => git add .
+
+commit - it is a record of change.
+git commit -m "some meassage"
+
+Push Command 
+push - upload local repo content to remote repo.    
+i.e. git push origin main 
+
+----------------------------------------------------
+
+Init Cammand
+
+Inti - use to create a new repo.
+
+i.e. git Init
+
+git remote add origin <link>
+to verify remote => git remote -v
+to check branch => git branch 
+git branch -M main (to remame branch)
+git push origin main
+
+
+
+
+
+
