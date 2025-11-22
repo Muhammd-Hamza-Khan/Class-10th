@@ -1,0 +1,52 @@
+github :portfilio
+1) account
+2) folder upload
+3) hosting
+
+
+git config --global --unset-all
+
+git scm
+
+for first time give access user name or email
+
+git config --global user.name "username"
+git config --global user.email "email"
+
+first time code upload commands:
+git init: for create local folder (.git)
+git status: track files or folders
+git add . : give access to track github folder
+git commit -m "message" : add message (-m)=>flag use for add commit for spefices work
+git remote add origin url :=>connect local to url
+git branch=>check branch name
+git push -u origin branchname:=>upload code on github
+
+
+after uplaod update new 
+
+git status: track files or folders
+git add . give access to track github folder
+git commit -m "update": add message (-m)=>flag use for add commit for spefices work
+git push -u origin branchname:=>upload code on github
+
+
+git remote -v : get url link
+
+
+html : 
+Github =>
+portfilio:projects:
+
+
+img =>
+
+table=>data =>tabular formate
+short table : single data formate(time table)(exam dates)=> no header,no footer,only body(data)
+long table : multiply header,footer,body
+company =>2023=>month
+
+
+tags :
+short table :table,tr,td,th=>border,bordercolor,cellpadding,cellspacing,colspan,rowspan,width,height
+long table=>table,thead,tbody,tfooter,td,tr,th
